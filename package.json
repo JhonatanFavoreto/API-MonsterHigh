@@ -1,0 +1,23 @@
+{
+  "name": "api-monsterhigh",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "API",
+    "node",
+    "Senai"
+  ],
+  "author": "Lucas",
+  "license": "MIT",
+  "description": "API Monster High",
+  "dependencies": {
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10"
+  }
+}
